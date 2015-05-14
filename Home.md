@@ -1,1 +1,0 @@
-Welcome to the NAGlib wiki! As the project develops, we will be adding pages to this wiki as a sort of preliminary documentation of the software (viz a documentation of the code). Feel free to ask questions.
